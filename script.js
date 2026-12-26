@@ -3,16 +3,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 1. Dynamic copyright year & default date
   const yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   const dateInput = document.getElementById("travelDate");
   if (dateInput) {
     const today = new Date().toISOString().split("T")[0];
     dateInput.min = today;
-    dateInput.value = today;
+    if (!dateInput.value) dateInput.value = today;
   }
 
-  // 2. Dynamic Island header on scroll (rAF-throttled, no forced reflow)
+  // 2. Dynamic Island header on scroll (rAF-throttled)
   const header = document.getElementById("header");
   let scrollTicking = false;
   let lastScrolled = null;
@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.classList.add("active");
       btn.setAttribute("aria-selected", "true");
 
-      currentMode = btn.dataset.mode;
+      currentMode = btn.dataset.mode || "vehicle";
       if (currentMode === "tour") {
         if (destLabel) destLabel.textContent = "Group Size / Notes";
         if (destInput) destInput.placeholder = "e.g., 12 people, 2 days";
@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       if (typeSelect) {
-        typeSelect.innerHTML = optionsMap[currentMode]
+        typeSelect.innerHTML = (optionsMap[currentMode] || optionsMap.vehicle)
           .map((item) => `<option value="${item}">${item}</option>`)
           .join("");
       }
@@ -164,9 +164,11 @@ document.addEventListener("DOMContentLoaded", () => {
   // 7. Quick "Inquire Now" buttons
   document.querySelectorAll(".quick-inquire").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const item = btn.dataset.item;
-      destInput?.focus();
-      if (destInput) destInput.placeholder = `Inquiry for ${item}`;
+      const item = btn.dataset.item || "Vehicle";
+      if (destInput) {
+        destInput.placeholder = `Inquiry for ${item}`;
+        destInput.focus();
+      }
       document.getElementById("home")?.scrollIntoView({ behavior: "smooth" });
     });
   });
@@ -188,14 +190,19 @@ document.addEventListener("DOMContentLoaded", () => {
   let galleryExpanded = false;
   let activeFilter = "all";
 
+  const normalizeCategory = (val) => (val || "").toLowerCase().replace(/[\s_-]+/g, "-").trim();
+
   const getVisibleItems = () =>
     galleryItems.filter(
-      (item) => !item.classList.contains("is-hidden") && !item.classList.contains("is-collapsed")
+      (item) =>
+        !item.classList.contains("is-hidden") &&
+        !item.classList.contains("is-collapsed") &&
+        item.style.display !== "none"
     );
 
   const renderGallery = () => {
     const matching = galleryItems.filter((item) => {
-      const cat = (item.dataset.category || "").toLowerCase();
+      const cat = normalizeCategory(item.dataset.category);
       const matches = activeFilter === "all" || cat === activeFilter;
       item.classList.toggle("is-hidden", !matches);
       return matches;
@@ -215,9 +222,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     toggleGalleryBtn.hidden = false;
     toggleGalleryBtn.setAttribute("aria-expanded", String(galleryExpanded));
-    toggleGalleryBtn.textContent = galleryExpanded
-      ? "Show Less Photos"
-      : "Show More Photos";
+    toggleGalleryBtn.textContent = galleryExpanded ? "Show Less Photos" : "Show More Photos";
   };
 
   const updateLightbox = () => {
@@ -250,7 +255,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      activeFilter = (btn.dataset.filter || "all").toLowerCase();
+      activeFilter = normalizeCategory(btn.dataset.filter || "all") || "all";
       filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
       galleryExpanded = false;
       renderGallery();
@@ -298,58 +303,49 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-// 9. Left/Right arrow scrolling with visibility toggle for Fleet & Packages carousels
-document.querySelectorAll(".carousel-wrapper").forEach((wrapper) => {
-  const track = wrapper.querySelector(".carousel-track");
-  const prevBtn = wrapper.querySelector(".carousel-prev");
-  const nextBtn = wrapper.querySelector(".carousel-next");
-  if (!track || !nextBtn) return;
+  // 9. Left/Right arrow scrolling for Fleet & Packages carousels
+  document.querySelectorAll(".carousel-wrapper").forEach((wrapper) => {
+    const track = wrapper.querySelector(".carousel-track");
+    const prevBtn = wrapper.querySelector(".carousel-prev");
+    const nextBtn = wrapper.querySelector(".carousel-next");
+    if (!track || !nextBtn) return;
 
-  const getStep = () => {
-    const firstCard = track.querySelector(".card");
-    if (!firstCard) return Math.max(track.clientWidth * 0.8, 240);
-    const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 16;
-    return firstCard.getBoundingClientRect().width + gap;
-  };
+    const getStep = () => {
+      const firstCard = track.querySelector(".card");
+      if (!firstCard) return Math.max(track.clientWidth * 0.8, 240);
+      const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 16;
+      return firstCard.getBoundingClientRect().width + gap;
+    };
 
-  const updateArrowVisibility = () => {
-    const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
-    const current = Math.abs(track.scrollLeft);
-    const hasOverflow = maxScroll > 2;
+    const updateArrowVisibility = () => {
+      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+      const current = Math.abs(track.scrollLeft);
+      const hasOverflow = maxScroll > 2;
 
-    if (prevBtn) prevBtn.hidden = !hasOverflow || current <= 2;
-    nextBtn.hidden = !hasOverflow || current >= maxScroll - 2;
-  };
+      if (prevBtn) prevBtn.hidden = !hasOverflow || current <= 2;
+      nextBtn.hidden = !hasOverflow || current >= maxScroll - 2;
+    };
 
-  const scrollByDir = (dir) => {
-    const isRtl = getComputedStyle(track).direction === "rtl";
-    const signedDir = isRtl ? -dir : dir;
-    track.scrollBy({ left: signedDir * getStep(), behavior: "smooth" });
-  };
+    const scrollByDir = (dir) => {
+      const isRtl = getComputedStyle(track).direction === "rtl";
+      track.scrollBy({ left: (isRtl ? -dir : dir) * getStep(), behavior: "smooth" });
+    };
 
-  prevBtn?.addEventListener("click", () => scrollByDir(-1));
-  nextBtn.addEventListener("click", () => scrollByDir(1));
+    prevBtn?.addEventListener("click", () => scrollByDir(-1));
+    nextBtn.addEventListener("click", () => scrollByDir(1));
 
-  track.addEventListener("scroll", updateArrowVisibility, { passive: true });
-  window.addEventListener("resize", updateArrowVisibility, { passive: true });
+    track.addEventListener("scroll", updateArrowVisibility, { passive: true });
+    window.addEventListener("resize", updateArrowVisibility, { passive: true });
 
-  track.querySelectorAll("img").forEach((img) => {
-    if (!img.complete) {
-      img.addEventListener("load", updateArrowVisibility, { once: true });
+    if ("ResizeObserver" in window) {
+      const ro = new ResizeObserver(updateArrowVisibility);
+      ro.observe(track);
     }
+
+    requestAnimationFrame(updateArrowVisibility);
   });
 
-  if ("ResizeObserver" in window) {
-    const ro = new ResizeObserver(updateArrowVisibility);
-    ro.observe(track);
-  }
-
-  requestAnimationFrame(updateArrowVisibility);
-});
-
-  // 10. Scroll reveals skipped (elements are immediately visible to avoid observer overhead)
-
-  // 11. Mobile-only Reviews Show More (1 default, 2 more on click)
+  // 10. Mobile-only Reviews Show More
   const MOBILE_INITIAL_REVIEWS = 1;
   const reviewsGrid =
     document.getElementById("reviewsGrid") ||
@@ -369,16 +365,13 @@ document.querySelectorAll(".carousel-wrapper").forEach((wrapper) => {
       return;
     }
 
-    const extraCount = cards.length - MOBILE_INITIAL_REVIEWS;
     cards.forEach((card, idx) => {
       card.classList.toggle("is-collapsed", !reviewsExpanded && idx >= MOBILE_INITIAL_REVIEWS);
     });
 
     toggleReviewsBtn.hidden = false;
     toggleReviewsBtn.setAttribute("aria-expanded", String(reviewsExpanded));
-    toggleReviewsBtn.textContent = reviewsExpanded
-      ? "Show Less Reviews"
-      : "Show More Reviews";
+    toggleReviewsBtn.textContent = reviewsExpanded ? "Show Less Reviews" : "Show More Reviews";
   };
 
   toggleReviewsBtn?.addEventListener("click", () => {
