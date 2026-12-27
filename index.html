@@ -10,18 +10,18 @@
   <link rel="icon" href="images/logo.webp" type="image/png" />
 
   <!-- Preload LCP hero images -->
-  <link rel="preload" as="image" href="images/wayanad-mobile.webp" media="(max-width: 720px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="images/wayanad.webp" media="(min-width: 721px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero.webp" media="(max-width: 720px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero-mobile.webp" media="(min-width: 721px)" fetchpriority="high" />
 
   <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
     rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript>
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
       rel="stylesheet" />
   </noscript>
 
@@ -106,9 +106,7 @@
         <h1 class="reveal-up delay-1">
           Explore Kerala <br>with <br>Kozhikode's #1 <br>Rated <br>Travel Partner
         </h1>
-        <p class="hero-sub reveal-up delay-2">
-          Reliable Cabs, Tempo Travellers (12–26 Seater) &amp; Custom Wayanad Tour Packages
-        </p>
+
         <div class="hero-cta reveal-up delay-2">
           <a href="#packages" class="btn btn-navy">Explore Now <span aria-hidden="true">&rarr;</span></a>
         </div>
@@ -164,12 +162,10 @@
   </section>
 
   <!-- Our Fleet -->
-  <section class="section" id="fleet">
+<section class="section" id="fleet">
     <div class="container">
       <div class="section-head section-head-left reveal">
-        
         <h2>Our Fleet</h2>
-        <p>From comfortable family cabs to spacious group coaches, all driven by polite, experienced local drivers.</p>
       </div>
 
       <div class="carousel-wrapper">
@@ -191,43 +187,55 @@
               <div class="card-actions">
                 <button type="button" class="btn btn-outline quick-inquire"
                   data-item="Tempo Traveller (12-26 Seater)">Inquire Now</button>
-                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20want%20to%20enquire%20about%20a%20Tempo%20Traveller."
+                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20a%20Tempo%20Traveller%20(12-26%20Seater)."
                   target="_blank" rel="noopener" class="btn btn-wa-outline"
-                  aria-label="Enquire about Tempo Traveller on WhatsApp">WhatsApp</a>
+                  aria-label="Enquire about Tempo Traveller on WhatsApp">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
               </div>
             </div>
           </article>
-
 
           <!-- Card 2 -->
           <article class="card reveal">
             <div class="card-media">
-              <img src="images/fleet/innova_dzire-509.webp"
-                srcset="images/fleet/innova_dzire-509.webp 509w, images/fleet/innova_dzire-1018.webp 1018w"
-                sizes="(max-width: 720px) 80vw, 340px" alt="Toyota Innova SUV cab / Swift Dzire sedan cab" width="509"
-                height="226" loading="lazy" decoding="async" />
-              <span class="pill">Sedan &amp; SUV</span>
+              <img src="images/fleet/innova-504.webp"
+                srcset="images/fleet/innova-504.webp 504w, images/fleet/innova.webp 480w"
+                sizes="(max-width: 720px) 80vw, 340px"
+                alt="Toyota Innova 6+1 seater SUV for family and outstation trips" width="504" height="403"
+                loading="lazy" decoding="async" />
+              <span class="pill">SUV</span>
             </div>
             <div class="card-body">
-              <h3>Toyota Innova &amp; Swift Dzire</h3>
-              <p class="card-meta">4+1 &amp; 6+1 Seater &bull; AC &bull; Airport &amp; Outstation</p>
+              <h3>Toyota Innova</h3>
+              <p class="card-meta">6+1 Seater &bull; AC &bull; Airport &amp; Outstation</p>
               <p class="card-desc">Ideal for family trips, railway/airport transfers, and comfortable hill-station
                 drives across Kerala.</p>
               <div class="card-actions">
                 <button type="button" class="btn btn-outline quick-inquire"
-                  data-item="Toyota Innova / Swift Dzire Cab">Inquire Now</button>
-                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20want%20to%20book%20a%20Toyota%20Innova%20or%20Swift%20Dzire."
+                  data-item="Toyota Innova (6+1 Seater)">Inquire Now</button>
+                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20a%20Toyota%20Innova%20(6%2B1%20Seater)."
                   target="_blank" rel="noopener" class="btn btn-wa-outline"
-                  aria-label="Book Toyota Innova or Swift Dzire on WhatsApp">WhatsApp</a>
+                  aria-label="Enquire about Toyota Innova on WhatsApp">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
               </div>
             </div>
           </article>
 
-
           <!-- Card 3 -->
           <article class="card reveal delay-2">
             <div class="card-media">
-              <img src="images/fleet/bus.webp" alt="Luxury Mini Bus for large groups" width="750" height="750"
+              <img src="images/fleet/bus-504.webp"
+                srcset="images/fleet/bus-504.webp 504w, images/fleet/bus.webp 750w"
+                sizes="(max-width: 720px) 80vw, 340px"
+                alt="Luxury Mini Bus for large group tours and corporate outings" width="504" height="504"
                 loading="lazy" decoding="async" />
               <span class="pill">Group Coach</span>
             </div>
@@ -239,52 +247,47 @@
               <div class="card-actions">
                 <button type="button" class="btn btn-outline quick-inquire"
                   data-item="Luxury Mini Bus (28-34 Seater)">Inquire Now</button>
-                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20want%20to%20enquire%20about%20a%20Luxury%20Mini%20Bus."
+                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20a%20Luxury%20Mini%20Bus%20(28-34%20Seater)."
                   target="_blank" rel="noopener" class="btn btn-wa-outline"
-                  aria-label="Enquire about Luxury Mini Bus on WhatsApp">WhatsApp</a>
+                  aria-label="Enquire about Luxury Mini Bus on WhatsApp">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
               </div>
             </div>
           </article>
 
           <!-- Card 4 (Placeholder) -->
           <article class="card reveal">
-            <div class="card-media card-placeholder">
-              <span>Image Placeholder 4</span>
-              <span class="pill">Category</span>
+            <div class="card-media">
+              <img src="images/fleet/dzire-504.webp"
+                srcset="images/fleet/dzire-504.webp 504w, images/fleet/dzire.webp 800w"
+                sizes="(max-width: 720px) 80vw, 340px"
+                alt="Swift Dzire 4+1 seater AC sedan for airport and city transfers" width="504" height="295"
+                loading="lazy" decoding="async" />
+              <span class="pill">Sedan</span>
             </div>
             <div class="card-body">
-              <h3>Vehicle Name 4</h3>
-              <p class="card-meta">Seating Capacity &bull; AC / Non-AC &bull; Type</p>
-              <p class="card-desc">Add a short description about this vehicle, comfort features, and ideal trip types
-                here.</p>
+              <h3>Swift Dzire</h3>
+              <p class="card-meta">4+1 Seater &bull; AC &bull; Airport &amp; Outstation</p>
+              <p class="card-desc">Ideal for family trips, railway/airport transfers, and comfortable drives across Kerala.</p>
               <div class="card-actions">
-                <button type="button" class="btn btn-outline quick-inquire" data-item="Vehicle Name 4">Inquire
-                  Now</button>
-                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20want%20to%20enquire%20about%20a%20vehicle."
-                  target="_blank" rel="noopener" class="btn btn-wa-outline">WhatsApp</a>
+                <button type="button" class="btn btn-outline quick-inquire"
+                  data-item="Swift Dzire (4+1 Seater)">Inquire Now</button>
+                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20a%20Swift%20Dzire%20(4%2B1%20Seater)."
+                  target="_blank" rel="noopener" class="btn btn-wa-outline"
+                  aria-label="Enquire about Swift Dzire on WhatsApp">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
               </div>
             </div>
           </article>
 
-          <!-- Card 5 (Placeholder) -->
-          <article class="card reveal">
-            <div class="card-media card-placeholder">
-              <span>Image Placeholder 5</span>
-              <span class="pill">Category</span>
-            </div>
-            <div class="card-body">
-              <h3>Vehicle Name 5</h3>
-              <p class="card-meta">Seating Capacity &bull; AC / Non-AC &bull; Type</p>
-              <p class="card-desc">Add a short description about this vehicle, comfort features, and ideal trip types
-                here.</p>
-              <div class="card-actions">
-                <button type="button" class="btn btn-outline quick-inquire" data-item="Vehicle Name 5">Inquire
-                  Now</button>
-                <a href="https://wa.me/919645204525?text=Hi%2C%20I%20want%20to%20enquire%20about%20a%20vehicle."
-                  target="_blank" rel="noopener" class="btn btn-wa-outline">WhatsApp</a>
-              </div>
-            </div>
-          </article>
         </div>
         <button type="button" class="carousel-arrow carousel-next" aria-label="Scroll fleet right">&#10095;</button>
       </div>
@@ -297,7 +300,6 @@
       <div class="section-head section-head-left reveal">
         
         <h2>Popular Tour Packages</h2>
-        <p>Flexible custom itineraries tailored around your dates, group size, and pickup point in Kozhikode.</p>
       </div>
 
       <div class="carousel-wrapper">
@@ -306,7 +308,7 @@
           <article class="card package-card reveal">
             <div class="card-media">
               <img src="images/packages/hill-station-332.webp"
-                srcset="images/packages/hill-station-332.webp 332w, images/packages/hill-station-664.webp 664w"
+                srcset="images/packages/hill-station-332.webp 332w, images/packages/hill-station-480.webp 480w, images/packages/hill-station-664.webp 664w"
                 sizes="(max-width: 720px) 80vw, 332px" alt="Wayanad misty hill station" width="332" height="332"
                 loading="lazy" decoding="async" />
               <span class="pill pill-accent">Top Pick</span>
@@ -319,7 +321,11 @@
               <div class="card-actions">
                 <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20the%20Wayanad%20Tour%20Package."
                   target="_blank" rel="noopener" class="btn btn-wa-outline btn-block"
-                  aria-label="Get custom quote for Wayanad Hill Station Getaway">Get Custom Quote</a>
+                  aria-label="Get custom quote for Wayanad Hill Station Getaway">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  Get Custom Quote</a>
               </div>
             </div>
           </article>
@@ -328,7 +334,7 @@
           <article class="card package-card reveal delay-1">
             <div class="card-media">
               <img src="images/packages/kozhikode-city-beach-332.webp"
-                srcset="images/packages/kozhikode-city-beach-332.webp 332w, images/packages/kozhikode-city-beach-664.webp 664w"
+                srcset="images/packages/kozhikode-city-beach-332.webp 332w, images/packages/kozhikode-city-beach-480.webp 480w, images/packages/kozhikode-city-beach-664.webp 664w"
                 sizes="(max-width: 720px) 80vw, 332px" alt="Kozhikode beach coastline" width="332" height="332"
                 loading="lazy" decoding="async" />
               <span class="pill">Full Day</span>
@@ -341,7 +347,11 @@
               <div class="card-actions">
                 <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20the%20Kozhikode%20City%20%26%20Beach%20Tour."
                   target="_blank" rel="noopener" class="btn btn-wa-outline btn-block"
-                  aria-label="Get custom quote for Kozhikode City and Beach Tour">Get Custom Quote</a>
+                  aria-label="Get custom quote for Kozhikode City and Beach Tour">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  Get Custom Quote</a>
               </div>
             </div>
           </article>
@@ -349,8 +359,10 @@
           <!-- Package 3 -->
           <article class="card package-card reveal delay-2">
             <div class="card-media">
-              <img src="images/packages/backwater-munnar.webp" alt="Kerala backwaters and Munnar tour" width="864"
-                height="864" loading="lazy" decoding="async" />
+              <img src="images/packages/backwater-munnar-332.webp"
+                srcset="images/packages/backwater-munnar-332.webp 332w, images/packages/backwater-munnar-664.webp 664w"
+                sizes="(max-width: 720px) 80vw, 332px" alt="Kerala backwaters and Munnar tea hills tour" width="332"
+                height="332" loading="lazy" decoding="async" />
               <span class="pill">Multi-Day</span>
             </div>
             <div class="card-body">
@@ -361,43 +373,65 @@
               <div class="card-actions">
                 <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20the%20Kerala%20Backwaters%20%26%20Munnar%20tour."
                   target="_blank" rel="noopener" class="btn btn-wa-outline btn-block"
-                  aria-label="Get custom quote for Kerala Backwaters and Munnar tour">Get Custom Quote</a>
+                  aria-label="Get custom quote for Kerala Backwaters and Munnar tour">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  Get Custom Quote</a>
               </div>
             </div>
           </article>
 
-          <!-- Package 4 (Placeholder) -->
+          <!-- Package 4  -->
           <article class="card package-card reveal">
-            <div class="card-media card-placeholder">
-              <span>Image Placeholder 4</span>
-              <span class="pill">Duration</span>
+            <div class="card-media">
+              <img src="images/packages/outstation-332.webp"
+                srcset="images/packages/outstation-332.webp 332w, images/packages/outstation-664.webp 664w"
+                sizes="(max-width: 720px) 80vw, 332px"
+                alt="Ooty tea estates, Mysore Palace, and Coimbatore outstation tour" width="332" height="187"
+                loading="lazy" decoding="async" />
+              <span class="pill">Outstation</span>
             </div>
             <div class="card-body">
-              <h3>Tour Package Title 4</h3>
-              <p class="card-meta">Duration &bull; Pickup Point</p>
-              <p class="card-desc">Add a short summary of destinations covered, highlights, and vehicle options here.
+              <h3>Ooty, Mysore & Coimbatore</h3>
+              <p class="card-meta">4-6 days &bull; Outstation Circuit</p>
+              <p class="card-desc">Explore Ooty's misty tea estates, the royal heritage of Mysore Palace, and Coimbatore's scenic foothills with dedicated transport, sightseeing, and stays.
               </p>
               <div class="card-actions">
-                <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20Tour%20Package%204."
-                  target="_blank" rel="noopener" class="btn btn-wa-outline btn-block">Get Custom Quote</a>
+                <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20the%20Ooty%2C%20Mysore%20%26%20Coimbatore%20tour."
+                  target="_blank" rel="noopener" class="btn btn-wa-outline btn-block"
+                  aria-label="Get custom quote for Ooty, Mysore and Coimbatore tour">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  Get Custom Quote</a>
               </div>
             </div>
           </article>
 
-          <!-- Package 5 (Placeholder) -->
+          <!-- Package 5  -->
           <article class="card package-card reveal">
-            <div class="card-media card-placeholder">
-              <span>Image Placeholder 5</span>
-              <span class="pill">Duration</span>
+            <div class="card-media">
+              <img src="images/packages/sabarimala-guruvayoor-332.webp"
+                srcset="images/packages/sabarimala-guruvayoor-332.webp 332w, images/packages/sabarimala-guruvayoor-664.webp 664w"
+                sizes="(max-width: 720px) 80vw, 332px"
+                alt="Sabarimala and Guruvayoor temple pilgrimage tour" width="332" height="187"
+                loading="lazy" decoding="async" />
+              <span class="pill">Pilgrimage</span>
             </div>
             <div class="card-body">
-              <h3>Tour Package Title 5</h3>
-              <p class="card-meta">Duration &bull; Pickup Point</p>
-              <p class="card-desc">Add a short summary of destinations covered, highlights, and vehicle options here.
+              <h3>Sabarimala & Guruvayoor</h3>
+              <p class="card-meta">3-4 days &bull; Sacred Kerala Circuit</p>
+              <p class="card-desc">A peaceful, guided devotional journey covering Sabarimala Sree Ayyappa Temple and Guruvayoor Sree Krishna Temple with comfortable transport, guides, and stays.
               </p>
               <div class="card-actions">
-                <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20Tour%20Package%205."
-                  target="_blank" rel="noopener" class="btn btn-wa-outline btn-block">Get Custom Quote</a>
+                <a href="https://wa.me/919645204525?text=Hi%2C%20please%20share%20details%20for%20the%20Sabarimala%20%26%20Guruvayoor%20tour."
+                  target="_blank" rel="noopener" class="btn btn-wa-outline btn-block"
+                  aria-label="Get custom quote for Sabarimala and Guruvayoor tour">
+                  <svg class="wa-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.93 1.35-.52.05-1.01.24-3.39-.7-2.87-1.14-4.71-4.08-4.85-4.27-.14-.19-1.16-1.54-1.16-2.94s.73-2.09.99-2.37c.26-.28.57-.35.76-.35.19 0 .38.01.55.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.42.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z" />
+                  </svg>
+                  Get Custom Quote</a>
               </div>
             </div>
           </article>
@@ -590,7 +624,6 @@
         <div>
           
           <h2>Gallery</h2>
-          <p>A glimpse of our fleet and popular Kerala routes.</p>
         </div>
         <div class="gallery-cta-wrap">
           <a href="https://share.google/0UryJ9oJA8gJ5ealU" target="_blank" rel="noopener" class="g-link-btn">
@@ -733,7 +766,7 @@
           </form>
 
           <div class="map-card">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.249630030547!2d75.78249869999999!3d11.243038099999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba659710fff1d69%3A0xb24ecca967f12c45!2sSopanam%20Travels%20Kozhikode!5e0!3m2!1sen!2sin!4v1798281239837!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe title="Sopanam Travels Kozhikode location map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.249630030547!2d75.78249869999999!3d11.243038099999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba659710fff1d69%3A0xb24ecca967f12c45!2sSopanam%20Travels%20Kozhikode!5e0!3m2!1sen!2sin!4v1798281239837!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </div>
         </div>
       </div>
