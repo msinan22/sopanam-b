@@ -69,12 +69,16 @@ vehicle: [
 "12–17 Seater Tempo Traveller",
 "19–26 Seater Tempo Traveller",
 "28–34 Seater Luxury Mini Bus",
+"Urbania Luxury Coach",
+"Toyota Innova Hycross"
 ],
 tour: [
 "Wayanad Hill Station Getaway",
 "Kozhikode City & Beach Tour",
 "Kerala Backwaters & Munnar",
-"Custom Family / Group Tour",
+"Ooty, Mysore & Kodaikanal",
+"Sabarimala & Guruvayoor",
+"Custom Family / Group Tour"
 ],
 };
 tabBtns.forEach((btn) => {
