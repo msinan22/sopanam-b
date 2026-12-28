@@ -70,7 +70,6 @@ a {
   margin-right: auto;
 }
 
-/* Header: completely transparent on initial load */
 .site-header {
   position: fixed;
   top: 0;
@@ -132,7 +131,7 @@ a {
   width: auto;
   object-fit: contain;
   transition: transform 0.25s ease;
-  filter: brightness(1.2) contrast(1.4);
+  filter: brightness(1.3) contrast(1.5);
 
 }
 
@@ -1331,9 +1330,6 @@ a {
     box-shadow: 0 12px 32px rgba(6, 20, 43, 0.28);
   }
 
-
-
-
   .nav-wrap {
     height: 54px;
     padding: 0 0.75rem;
@@ -1362,8 +1358,8 @@ a {
     top: 62px;
     left: 0;
     right: 0;
-    background: rgba(11, 25, 48, 0.96);
-    backdrop-filter: blur(16px);
+    background: rgb(0, 0, 0);
+    backdrop-filter: blur(10px);
     flex-direction: column;
     padding: 1rem 1.5rem;
     border-radius: 18px;
@@ -1394,7 +1390,6 @@ a {
     color: #ffffff;
   }
 
-  /* Clear phone pill fill/border when at the top of the page */
   .site-header:not(.scrolled) .nav-phone {
     background: transparent;
     border-color: transparent;
@@ -1448,7 +1443,6 @@ a {
     line-height: 1.25;
   }
 
-  /* 2-column top row for Pick-up Location & Travel Date on mobile */
   .booking-form {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.65rem;
