@@ -1325,7 +1325,7 @@ a {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1024px) {
   .site-header {
     width: 100%;
     margin: 0 auto;
