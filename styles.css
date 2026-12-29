@@ -635,8 +635,8 @@ a {
   position: absolute;
   top: 44%;
   transform: translateY(-50%);
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--border);
   background: #fff;
@@ -806,8 +806,8 @@ a {
 }
 
 .trust-icon {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 10px;
   background: #f4f1ea;
   color: var(--navy);

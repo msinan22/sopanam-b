@@ -6,12 +6,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
     content="Sopanam Travels Kozhikode — Reliable cabs, Tempo Travellers (12–26 seater), luxury buses, and Wayanad & Kerala tour packages. Rated 5.0/5 on Google." />
-  <title>Sopanam Travels Kozhikode | Cabs, Tempo Travellers & Tour Packages</title>
-  <link rel="icon" href="images/logo.webp" type="image/png" />
+  <title>Sopanam Travels Kozhikode | Tempo Traveller, Bus &amp; Cab Hire</title>
+  <link rel="canonical" href="https://sopanamravels.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sopanam Travels Kozhikode | Tempo Traveller, Bus &amp; Cab Hire" />
+  <meta property="og:description" content="Sopanam Travels Kozhikode — Reliable cabs, Tempo Travellers (12–26 seater), luxury buses, and Wayanad &amp; Kerala tour packages. Rated 5.0/5 on Google." />
+  <meta property="og:url" content="https://sopanamravels.com/" />
+  <meta property="og:image" content="https://sopanamravels.com/images/hero.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sopanam Travels Kozhikode | Tempo Traveller, Bus &amp; Cab Hire" />
+  <meta name="twitter:description" content="Sopanam Travels Kozhikode — Reliable cabs, Tempo Travellers (12–26 seater), luxury buses, and Wayanad &amp; Kerala tour packages." />
+  <meta name="twitter:image" content="https://sopanamravels.com/images/hero.webp" />
+  <link rel="icon" href="images/logo.webp" type="image/webp" />
 
   <!-- Preload LCP hero images -->
-  <link rel="preload" as="image" href="images/hero.webp" fetchpriority="high" />
-  <link rel="preload" as="image" href="images/hero-mobile.webp" media="(min-width: 721px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero.webp" media="(min-width: 721px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero-mobile.webp" media="(max-width: 720px)" fetchpriority="high" />
 
   <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,22 +40,50 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "TravelAgency",
-    "name": "Sopanam Travels Kozhikode",
-    "telephone": "+919645204525",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Prabha Hot & Cool, Heritage Building, C/o, Railway Station Rd, Palayam",
-      "addressLocality": "Kozhikode",
-      "addressRegion": "KL",
-      "postalCode": "673002",
-      "addressCountry": "IN"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "254"
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Sopanam Travels Kozhikode",
+        "url": "https://sopanamravels.com/"
+      },
+      {
+        "@type": ["TravelAgency", "LocalBusiness"],
+        "name": "Sopanam Travels Kozhikode",
+        "alternateName": ["Sopanam Travels Calicut", "Sobhanam Travels Kozhikode"],
+        "url": "https://sopanamravels.com/",
+        "telephone": "+919645204525",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Prabha Hot & Cool, Heritage Building, C/o, Railway Station Rd, Palayam",
+          "addressLocality": "Kozhikode",
+          "addressRegion": "KL",
+          "postalCode": "673002",
+          "addressCountry": "IN"
+        },
+        "areaServed": ["Kozhikode", "Calicut", "Wayanad", "Kerala"],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Fleet & Tour Packages",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tempo Traveller Rental (12–26 Seater) in Kozhikode" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Luxury Mini Bus & Coach Hire (28–34 Seater)" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cabs & SUVs (Innova, Hycross, Dzire) for Airport & Railway Transfers" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wayanad & Kerala Tour Packages from Calicut" } }
+          ]
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "254"
+        }
+      }
+    ]
   }
   </script>
 
@@ -94,6 +132,7 @@
     </div>
   </header>
 
+  <main>
   <!-- Hero Section -->
   <section class="hero" id="home">
     <div class="hero-bg" aria-hidden="true"></div>
@@ -842,6 +881,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- Footer -->
   <footer class="site-footer">
