@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sopanamtravels.com/sitemap.xml
+Sitemap: https://tempotaxibustravelskozhikode.in/sitemap.xml
